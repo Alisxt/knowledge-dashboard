@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>金渐成与天机奇谈资料库</title>
+    <link rel="stylesheet" href="./styles.css?v=20260602-ux-2">
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">资</div>
+          <div>
+            <h1 id="appTitle">金渐成与天机奇谈资料库</h1>
+            <p id="appSubtitle">原文、交易模型、关键词、案例与风险线索的本地检索台</p>
+          </div>
+        </div>
+        <div class="source-switch" aria-label="资料源切换">
+          <button class="source-tab active" type="button" data-source="jjc">金渐成</button>
+          <button class="source-tab" type="button" data-source="tianji">天机奇谈</button>
+        </div>
+        <div class="global-search-wrap">
+          <div class="global-search">
+            <input id="searchInput" type="search" placeholder="搜索：英伟达、负成本、金字塔、茅台..." autocomplete="off">
+            <button id="clearSearch" type="button" title="清空搜索">×</button>
+          </div>
+          <div id="searchPanel" class="search-panel" hidden></div>
+        </div>
+      </header>
+
+      <section class="stats-row" id="statsRow"></section>
+
+      <nav class="tabs" id="tabs" aria-label="视图切换"></nav>
+
+      <main class="workspace">
+        <aside class="article-rail">
+          <div class="rail-head">
+            <strong>文章</strong>
+            <span id="articleCount"></span>
+          </div>
+          <div class="filter-row">
+            <select id="yearFilter" aria-label="年份筛选"></select>
+            <select id="articleSort" aria-label="排序">
+              <option value="desc">新到旧</option>
+              <option value="asc">旧到新</option>
+            </select>
+          </div>
+          <div id="articleList" class="article-list"></div>
+        </aside>
+
+        <section class="content-panel">
+          <div id="overviewView" class="view active"></div>
+          <div id="articlesView" class="view"></div>
+          <div id="modelsView" class="view"></div>
+          <div id="pointsView" class="view"></div>
+          <div id="keywordsView" class="view"></div>
+          <div id="casesView" class="view"></div>
+          <div id="groupsView" class="view"></div>
+          <div id="risksView" class="view"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./data.js?v=20260602-ux-2"></script>
+    <script src="./tianji_data.js?v=20260602-ux-2"></script>
+    <script src="./app.js?v=20260602-ux-2"></script>
+  </body>
+</html>
